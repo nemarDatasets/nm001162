@@ -1,0 +1,80 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Enrique García-Marco": {
+      "orcid": "0000-0002-5796-5124",
+      "affiliations": [
+        {
+          "name": "Universidad de La Laguna"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.4458608",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1016/j.cortex.2021.03.016",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001162",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001162",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Crossing hands behind your back reduces recall of manual action sentences and alters brain dynamics",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "11.26 GB (53 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "description": "Raw EEG dataset from 26 participants who learned and recalled sentences describing manual or attentional actions while holding their hands in front of or crossed behind their backs. The study used a 2 (verb type) x 2 (hand posture) within-participant design to test how body posture affects memory for action language and brain dynamics. The data are a BIDS conversion of the original Zenodo release, with the Neuroscan CNT recordings rewritten as BrainVision files.",
+  "methods_description": "Participants completed 12 experimental blocks of 11 sentences each (5 manual, 5 attentional, 1 filler), preceded by a practice block of 5 sentences. Each block had a learning phase, a one-minute distractor task, and a recall phase. EEG was recorded with a Neuroscan system at 500 Hz, and the CNT files were converted to BrainVision float32 format without filtering or re-referencing.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "embodied cognition"
+    },
+    {
+      "term": "action language"
+    },
+    {
+      "term": "hand posture"
+    },
+    {
+      "term": "sentence recall"
+    },
+    {
+      "term": "Memory",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D008568"
+    }
+  ],
+  "source_hash": "ab70c0f619948bc77f6fc4ede2717c3f2b28e8487c048275c96033b7bd410174"
+}
