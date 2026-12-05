@@ -2,7 +2,7 @@
 
 ## What this dataset is
 
-BIDS (raw) EEG dataset: Crossing hands behind your back reduces recall of manual action sentences and alters brain dynamics. This deposit contains 26 participant(s); 26 EEG recording(s); task(s): crossinghandsbehind. Source record: https://zenodo.org/records/4458608.
+BIDS (raw) EEG dataset: Crossing hands behind your back reduces recall of manual action sentences and alters brain dynamics. This deposit contains 26 participant(s); 26 EEG recording(s); task(s): actionsentencerecall. Source record: https://zenodo.org/records/4458608.
 The experiment involved a 2 Verb (manual, attentional) x 2 Hand posture (front, behind) within-participant design. Half of the participants were assigned randomly to one of the two sets of 120 experimental sentences. The sentences were divided into 12 experimental blocks of 11 sentences each: 5 manual and 5 attentional sentences as experimental materials, and 1 filler sentence that was added at the beginning of each block to discard recall primacy effects and excluded from the analysis. An additional block of 5 sentences was used as practice. Each experimental block consisted of: a) learning phase, including the 10 experimental sentences in random order, plus the initial filler sentence, b) one-minute distractive task, c) recall phase. For more information about the data, please refer to the Corresponding Author
 
 This BIDS dataset contains 26 recordings from 26 subject labels, 25.4 h of data in total (measured from the file headers).
@@ -23,7 +23,7 @@ Participant count: the upstream record's description states no participant count
 - No filtering, resampling, re-referencing or channel removal was applied here. Channels typed other than EEG (from their names): HEO (EOG), VEO (EOG); all other channels are typed EEG.
 - Recording dates and subject fields were removed from the headers. Electrode coordinates that the file readers derive from default layouts are not included.
 - 6240 event markers stored in the source files are written to `events.tsv` and the `.vmrk` files.
-- The file names carry no task name; the task label `crossinghandsbehind` was taken from the upstream record title in condensed form.
+- The file names carry no task name; the task label `actionsentencerecall` was taken from the upstream record title ("... reduces recall of manual action sentences ..."), because the file names and the record text name no task.
 
 ## What was left out
 Everything in the upstream record that is not one of the recording files above (see the record for its file list). See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
@@ -39,4 +39,4 @@ Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars; signal values we
 
 ## At a glance
 
-- 26 participant(s); 26 EEG recording(s); task(s): crossinghandsbehind; device (sidecar): Neuroscan; sampling 500.0 Hz (values carried over to float32; details in What was converted).
+- 26 participant(s); 26 EEG recording(s); task(s): actionsentencerecall; device (sidecar): Neuroscan; sampling 500.0 Hz (values carried over to float32; details in What was converted).

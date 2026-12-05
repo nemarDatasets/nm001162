@@ -1,3 +1,8 @@
+1.0.3 2026-12-05
+  - task label `actionsentencerecall` replaces `crossinghandsbehind` (taken from the upstream record title ("... reduces recall of manual action sentences ..."), because the file names and the record text name no task).
+  - README: corrected statements about channel types, label provenance, participant count and left-out files.
+  - Version in dataset_description.json set to 1.0.3 (was 1.0.2).
+
 1.0.2 2026-12-05
   - channels.tsv: HEO, VEO typed EOG (they were typed EEG); EEGChannelCount/EOGChannelCount updated in 26 sidecars.
   - README: corrected statements about channel types, label provenance, participant count and left-out files.
