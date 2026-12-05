@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Crossing hands behind your back reduces recall of manual action sentences and alters brain dynamics",
+  "description": "EEG recordings from 26 participants performing a sentence learning and recall task with a 2 (verb type: manual vs. attentional) x 2 (hand posture: front vs. behind the back) within-participant design. The dataset supports investigation of how hand posture affects recall of manual action sentences and associated brain dynamics. It is a BIDS conversion of a Zenodo deposit, with Neuroscan CNT recordings rewritten as BrainVision files.",
+  "methods_description": "Participants studied blocks of 10 experimental sentences (5 manual, 5 attentional) plus an initial filler, then performed a one-minute distractor task and a recall phase, with hands held in front or behind the back. There were 12 experimental blocks plus a practice block. EEG was recorded with a Neuroscan system at 500 Hz, with HEO and VEO EOG channels.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Enrique García-Marco": {
       "orcid": "0000-0002-5796-5124",
@@ -11,6 +16,28 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "action language"
+    },
+    {
+      "term": "sentence recall"
+    },
+    {
+      "term": "hand posture"
+    },
+    {
+      "term": "embodied cognition"
+    },
+    {
+      "term": "Memory",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D008568"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.4458608",
@@ -33,14 +60,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Crossing hands behind your back reduces recall of manual action sentences and alters brain dynamics",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "11.26 GB (53 files)"
   ],
@@ -52,29 +76,5 @@
     ".vmrk",
     ".yml"
   ],
-  "description": "Raw EEG dataset from 26 participants who learned and recalled sentences describing manual or attentional actions while holding their hands in front of or crossed behind their backs. The study used a 2 (verb type) x 2 (hand posture) within-participant design to test how body posture affects memory for action language and brain dynamics. The data are a BIDS conversion of the original Zenodo release, with the Neuroscan CNT recordings rewritten as BrainVision files.",
-  "methods_description": "Participants completed 12 experimental blocks of 11 sentences each (5 manual, 5 attentional, 1 filler), preceded by a practice block of 5 sentences. Each block had a learning phase, a one-minute distractor task, and a recall phase. EEG was recorded with a Neuroscan system at 500 Hz, and the CNT files were converted to BrainVision float32 format without filtering or re-referencing.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "embodied cognition"
-    },
-    {
-      "term": "action language"
-    },
-    {
-      "term": "hand posture"
-    },
-    {
-      "term": "sentence recall"
-    },
-    {
-      "term": "Memory",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D008568"
-    }
-  ],
-  "source_hash": "ab70c0f619948bc77f6fc4ede2717c3f2b28e8487c048275c96033b7bd410174"
+  "source_hash": "1ee06ce6a07592b0bae7ccf98d64ceb3f20bb0e248ad9039375430c98530b247"
 }
