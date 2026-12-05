@@ -15,18 +15,18 @@ Enrique García-Marco. "Crossing hands behind your back reduces recall of manual
 ## Source
 Upstream record: Crossing hands behind your back reduces recall of manual action sentences and alters brain dynamics, https://doi.org/10.5281/zenodo.4458608 (CC-BY-4.0), retrieved 2026-12-05.
 Associated publication: https://doi.org/10.1016/j.cortex.2021.03.016
-Participant count: the upstream record states no participant count; the 26 subject labels come from the upstream file and folder names, and no mapping of labels to participants was added or inferred.
+Participant count: the upstream record's description states no participant count; the associated paper (https://doi.org/10.1016/j.cortex.2021.03.016) reports that thirty students took part and twenty-six were analysed, which equals the 26 recording files; the 26 subject labels come from the upstream file names (Subject (N).cnt), and no mapping of labels to people beyond that was added or inferred.
 
 ## What was converted
-- Every recording file of the type above found in the upstream record, one BIDS recording per upstream file. Subject, session, task and run labels come from the upstream file and folder names.
+- Every recording file of the type above found in the upstream record, one BIDS recording per upstream file. Subject, session and run labels come from the upstream file and folder names; the task label comes from the upstream record (see the bullet on the task label below).
 - The 26 upstream recording files (Neuroscan CNT) were read with `mne.io.read_raw_cnt` and rewritten as BrainVision files (`.vhdr/.vmrk/.eeg`, IEEE float32) with MNE-Python and mne-bids. Sampling rate, channel names and units come from the source files (calibrated µV stored in the CNT header); sampling rate(s) in this release: 500 Hz. Read back from the BrainVision files, the first and the last 30 000 samples of every recording agree with the source to float32 precision (largest relative difference 5.8e-08).
-- No filtering, resampling, re-referencing or channel removal was applied here. Channel types were assigned from the channel names (EOG/ECG/EMG/trigger-like names); all other channels are typed EEG.
+- No filtering, resampling, re-referencing or channel removal was applied here. Channels typed other than EEG (from their names): HEO (EOG), VEO (EOG); all other channels are typed EEG.
 - Recording dates and subject fields were removed from the headers. Electrode coordinates that the file readers derive from default layouts are not included.
 - 6240 event markers stored in the source files are written to `events.tsv` and the `.vmrk` files.
 - The file names carry no task name; the task label `crossinghandsbehind` was taken from the upstream record title in condensed form.
 
 ## What was left out
-Everything that is not a recording file of the type above: stimulus files, analysis code, derived or preprocessed data, documents, spreadsheets and archives. See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
+Everything in the upstream record that is not one of the recording files above (see the record for its file list). See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
 
 ## Conversion
 

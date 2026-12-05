@@ -63,5 +63,5 @@ O1	EEG	uV	n/a	n/a	ElectroEncephaloGram	500.0	good	n/a
 OZ	EEG	uV	n/a	n/a	ElectroEncephaloGram	500.0	good	n/a
 O2	EEG	uV	n/a	n/a	ElectroEncephaloGram	500.0	good	n/a
 CB2	EEG	uV	n/a	n/a	ElectroEncephaloGram	500.0	good	n/a
-HEO	EEG	uV	n/a	n/a	ElectroEncephaloGram	500.0	good	n/a
-VEO	EEG	uV	n/a	n/a	ElectroEncephaloGram	500.0	good	n/a
+HEO	EOG	uV	n/a	n/a	ElectroEncephaloGram	500.0	good	n/a
+VEO	EOG	uV	n/a	n/a	ElectroEncephaloGram	500.0	good	n/a
