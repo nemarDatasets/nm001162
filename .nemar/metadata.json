@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Crossing hands behind your back reduces recall of manual action sentences and alters brain dynamics",
-  "description": "A BIDS-formatted EEG dataset of 26 participants performing a sentence recall task with a 2 (verb type: manual vs. attentional) x 2 (hand posture: in front vs. crossed behind the back) within-participant design. It supports investigation of how hand posture affects memory for manual action sentences and the associated brain dynamics. Recordings were converted from Neuroscan CNT to BrainVision format from the original Zenodo release.",
-  "methods_description": "Participants learned blocks of 10 experimental sentences (5 manual, 5 attentional) plus an initial filler, then completed a one-minute distractor task and a recall phase. There were 12 experimental blocks and a practice block, with two sets of 120 sentences assigned randomly across participants. EEG was recorded with a Neuroscan system at 500 Hz, including HEO and VEO EOG channels.",
+  "description": "EEG recordings from 26 participants performing a sentence recall task in which manual-action and attentional verb sentences were learned with the hands held either in front of or crossed behind the back. The 2 (verb type) x 2 (hand posture) within-participant design was used to study how hand posture affects recall of manual action language and brain dynamics. The data are a BIDS conversion of a Zenodo release, with Neuroscan CNT recordings rewritten as BrainVision files.",
+  "methods_description": "Participants learned blocks of 10 experimental sentences (5 manual, 5 attentional) plus an initial filler, then completed a one-minute distractor task and a recall phase. There were 12 experimental blocks and one practice block. EEG was recorded with a Neuroscan system at 500 Hz, with HEO and VEO EOG channels, and converted from CNT to BrainVision format with MNE-Python and mne-bids.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -71,10 +71,11 @@
   "formats": [
     ".eeg",
     ".json",
+    ".md",
     ".tsv",
     ".vhdr",
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "658f03a719dd9de75f1e12b1c9565ec92ac1e6d93da33628cdbeb3d8871d4790"
+  "source_hash": "3fa896350bfc79e1d84f8739656a9b0387f45584bad792c635015edb4c46de25"
 }
