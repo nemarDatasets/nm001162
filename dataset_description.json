@@ -1,0 +1,24 @@
+{
+  "Name": "Crossing hands behind your back reduces recall of manual action sentences and alters brain dynamics",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Enrique García-Marco"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.4458608",
+      "URL": "https://zenodo.org/records/4458608"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1016/j.cortex.2021.03.016",
+    "https://zenodo.org/records/4458608"
+  ],
+  "EthicsApprovals": [
+    "The Research Ethics Committee of the University of La Laguna approved this study, and the experiment was conducted according to the principles expressed in the Declaration of Helsinki. (https://doi.org/10.1016/j.cortex.2021.03.016)"
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
