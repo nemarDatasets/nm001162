@@ -1,3 +1,6 @@
+1.0.4 2026-12-15
+  - Bumped version and updated CHANGES date to 2026-12-15.
+
 1.0.3 2026-12-05
   - task label `actionsentencerecall` replaces `crossinghandsbehind` (taken from the upstream record title ("... reduces recall of manual action sentences ..."), because the file names and the record text name no task).
   - README: corrected statements about channel types, label provenance, participant count and left-out files.

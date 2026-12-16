@@ -4,7 +4,7 @@
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
   "Authors": [
-    "Enrique García-Marco"
+    "Enrique Garc\u00eda-Marco"
   ],
   "SourceDatasets": [
     {
@@ -19,7 +19,7 @@
   "EthicsApprovals": [
     "The Research Ethics Committee of the University of La Laguna approved this study, and the experiment was conducted according to the principles expressed in the Declaration of Helsinki. (https://doi.org/10.1016/j.cortex.2021.03.016)"
   ],
-  "Version": "1.0.3",
+  "Version": "1.0.4",
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
   "DatasetDOI": "10.82901/nemar.nm001162"
 }
