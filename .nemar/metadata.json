@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Crossing hands behind your back reduces recall of manual action sentences and alters brain dynamics",
-  "description": "EEG recordings from 26 participants performing a sentence recall task in which manual-action and attentional verb sentences were learned with the hands held either in front of or crossed behind the back. The 2 (verb type) x 2 (hand posture) within-participant design was used to study how hand posture affects recall of manual action language and brain dynamics. The data are a BIDS conversion of a Zenodo release, with Neuroscan CNT recordings rewritten as BrainVision files.",
-  "methods_description": "Participants learned blocks of 10 experimental sentences (5 manual, 5 attentional) plus an initial filler, then completed a one-minute distractor task and a recall phase. There were 12 experimental blocks and one practice block. EEG was recorded with a Neuroscan system at 500 Hz, with HEO and VEO EOG channels, and converted from CNT to BrainVision format with MNE-Python and mne-bids.",
+  "description": "EEG recordings from 26 participants performing a sentence recall task in which manual-action and attentional verb sentences were learned while hands were held in front of or crossed behind the back. The 2 (verb type) x 2 (hand posture) within-participant design examines how hand posture affects recall of manual action language and the associated brain dynamics. The data are a BIDS conversion of a Zenodo release, recorded at 500 Hz with a Neuroscan system.",
+  "methods_description": "Participants learned blocks of 10 experimental sentences (5 manual, 5 attentional) plus an initial filler, followed by a one-minute distractor task and a recall phase. There were 12 experimental blocks and one practice block. Sentences were divided into two sets, and each participant was randomly assigned one set. EEG was recorded with Neuroscan at 500 Hz, including HEO and VEO EOG channels. The original CNT files were converted to BrainVision format.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -21,16 +21,16 @@
       "term": "EEG"
     },
     {
-      "term": "action language"
+      "term": "embodied language"
     },
     {
-      "term": "sentence recall"
+      "term": "action sentences"
     },
     {
       "term": "hand posture"
     },
     {
-      "term": "embodied cognition"
+      "term": "memory recall"
     },
     {
       "term": "Memory",
@@ -77,5 +77,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "3fa896350bfc79e1d84f8739656a9b0387f45584bad792c635015edb4c46de25"
+  "source_hash": "177837e96abc168359ef32bc9945310789a0338cbbc9b7be5f202421ab825de9"
 }
